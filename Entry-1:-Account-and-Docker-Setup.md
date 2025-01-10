@@ -12,7 +12,7 @@
 * Opening Docker Desktop for the first time:
 ![Docker opened for the first time](https://github.com/user-attachments/assets/5d733d20-e8f5-4fad-bb50-19b811b5cb3c)
 
-### Creating a new image and containe from the BCB420 Dockerfile
+### Creating a new image and container from the BCB420 Dockerfile
 * Connected the Windows Powershell in my computer as the terminal in Docker
 * Using Powershell, I created a directory to store all my code: `C:\Users\chloe\Desktop\bcb420_code`
 * Navigated to that directory and entered the following command:
