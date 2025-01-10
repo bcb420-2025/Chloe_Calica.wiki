@@ -28,6 +28,6 @@ docker run -e PASSWORD=changeit --rm \
 * Signed in to RStudio with: 
   * username: rstudio
   * password: changeit
-  * Can change password by adding the parameter `-e PASSWORD=changeit` in the above docker command
+  * Can change password by specifying the parameter of `-e PASSWORD=changeit` in the above docker command
 
 
