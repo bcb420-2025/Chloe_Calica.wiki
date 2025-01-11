@@ -16,7 +16,7 @@
 * Connected the Windows Powershell in my computer as the terminal in Docker
 * Using Powershell, I created a directory to store all my code: `C:\Users\chloe\Desktop\bcb420_code`
 * Navigated to that directory and entered the following command:
-```{r, eval=FALSE}
+```
 docker run -e PASSWORD=changeit --rm \ 
   -v ${PWD}:/home/rstudio/projects -p 8787:8787 \
   risserlin/bcb420-base-image:winter2025
