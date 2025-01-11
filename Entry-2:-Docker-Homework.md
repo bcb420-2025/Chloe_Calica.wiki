@@ -40,7 +40,9 @@
     * Compute the fold change for each gene.
     > As a reminder, fold change formula is the mean of the conditions divided by mean of the controls.
 
-> Created a notebook called `basic_RNotebook.Rmd` with the above specified functions. Below image shows the final dataframe created by the notebook.
-![Final Dataframe](https://github.com/user-attachments/assets/64e5bf65-afd1-45f3-abc2-03369883b17a)
+* Created a notebook called `basic_RNotebook.Rmd` with the above specified functions. Below image shows the final dataframe created by the notebook.
+![Final Dataframe](https://github.com/user-attachments/assets/f7479e8e-08ce-4c9f-81a8-5eacee16e70d)
+
+* Made the mistake of not putting the notebook inside `projects/` so had to redo it.
 
 2. Push your Docker file and your basic RNotebook to your github repo
