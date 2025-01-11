@@ -8,5 +8,5 @@
 * **Fun Fact:** I have adopted two cats named Anchovy and Tuna.
 
 ## Journal Entries
-*
+* [Entry 1: Account and Docker Setup](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-1:-Account-and-Docker-Setup)
 
