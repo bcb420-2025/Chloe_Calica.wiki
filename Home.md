@@ -18,5 +18,5 @@ Entries are labelled in the following format: `Week # . Entry # within that week
 * [Entry 2.1: Basic Course Prep](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-2.1:-Basic-Course-Prep)
 * [Entry 2.2: R-Basics](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-2.2:-R%E2%80%90Basics)
 * [Entry 2.3: Bioinformatics Basics](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-2.3:-Bioinformatics-Basics)
-* [Entry 2.4: Mock Quiz Concept Review]()
+* [Entry 2.4: Mock Quiz Concept Review](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-2.4:-Mock-Quiz-Concept-Review)
 
