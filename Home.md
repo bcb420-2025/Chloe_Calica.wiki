@@ -11,5 +11,5 @@
 Entries are nlabelled in the following format: `Week # . Entry # within that week` so **Entry 1.1** below indicates that the journal entry was created for week 1 and it is the first entry for that week.
 
 * [Entry 1.1: Account and Docker Setup](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-1:-Account-and-Docker-Setup)
-* [Entry 1.2: Docker Homework](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-2:-Docker-Homework)
+* [Entry 1.2: Docker Homework](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-1.2:-Docker-Homework)
 
