@@ -8,7 +8,7 @@
 * **Fun Fact:** I have adopted two cats named Anchovy and Tuna.
 
 ## Journal Entries
-Entries are nlabelled in the following format: `Week # . Entry # within that week` so **Entry 1.1** below indicates that the journal entry was created for week 1 and it is the first entry for that week.
+Entries are labelled in the following format: `Week # . Entry # within that week` so **Entry 1.1** below indicates that the journal entry was created for week 1 and it is the first entry for that week. Additionally, headers for the week numbers were added to better group the journal entries so its easier to navigate thru them.
 
 ### Week 1
 * [Entry 1.1: Account and Docker Setup](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-1.1:-Account-and-Docker-Setup)
