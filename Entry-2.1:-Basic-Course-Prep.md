@@ -26,7 +26,7 @@ While editing my wiki, I also notice several buttons on the top of the page that
 ### How to Reference
 Use APA citation for this course and consider the following points [1] when referencing:
 
-1. 
+1. Wiki: reference by??** Need to find how to reference better!**
 2. R code: put citations as comments
 3. Image: aside from URL, add author and context
 4. Links: must be original source, not a site pointing to the source
@@ -35,4 +35,3 @@ Use APA citation for this course and consider the following points [1] when refe
 ## References
 [1]: Steipe, B., Isserlin R. (2020). *Chapter 5 Plagiarism and academic integrity*. https://bcb420-2025.github.io/General_course_prep/plagiarism.html
 
-!! Need to find how to reference better !!
