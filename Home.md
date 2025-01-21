@@ -12,4 +12,6 @@ Entries are nlabelled in the following format: `Week # . Entry # within that wee
 
 * [Entry 1.1: Account and Docker Setup](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-1.1:-Account-and-Docker-Setup)
 * [Entry 1.2: Docker Homework](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-1.2:-Docker-Homework)
-
+* [Entry 2.1: Basic Course Prep](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-2.1:-Basic-Course-Prep)
+* [Entry 2.2: R-Basics]()
+* [Entry 2.3: Bioinformatics Basics]()
