@@ -47,3 +47,11 @@ To structure an abstraction, need to define labels and structure relationaships.
  * Ontology is a set of terms from a controlled vocabulary and the set of relationships between them.
 * represent knowledge bases and define the semantics of the domain
 * useful for exchanging data between databases: mapping the meaning when structure can't be mapped.
+
+## Protein Identifiers
+* **UniProt** 
+* **Refseq** - specify in the names what they are so if the names have a "P", it represents a protein
+* ~~Hugo Gene ID / HGNC~~ - only for genes
+* **Genbank**
+* **Ensembl** - also specify in the names: T=transcript, P=protein, G=gene
+
