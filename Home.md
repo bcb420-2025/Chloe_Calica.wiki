@@ -20,3 +20,6 @@ Entries are labelled in the following format: `Week # . Entry # within that week
 * [Entry 2.3: Bioinformatics Basics](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-2.3:-Bioinformatics-Basics)
 * [Entry 2.4: Mock Quiz Concept Review](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-2.4:-Mock-Quiz-Concept-Review)
 
+### Week 3
+ * [Entry 3.1: RMarkdown Basics](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-3.1:-RMarkdown-Basics)
+
