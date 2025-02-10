@@ -16,12 +16,12 @@
 - Total of 12 samples: one control and one condition for each cell line with three replicates each. 
 - Authors investigate difference between the cell lines before and after exposure then a 72-hour period which allows for epigenetic responses to occur in the human cells.
 
-# General Experiment Design
+## General Experiment Design
 ![image](https://github.com/user-attachments/assets/d631878f-8744-408a-b0a4-81a32a026054)
 
 **Experimental workflow for human cell models exposed to B. burgdorferi B31.** HUVECs and HEK-293 cells were exposed to B. burgdorferi B31 for 72 h. RNA and DNA were extracted and subjected to library preparation for next-generation sequencing (RNA-seq and enzymatic methyl-seq). Genome-wide epigenomic and transcriptomic data were used for functional enrichment analysis.
 
-_Obtained from Figure 1 of the original publivation ([Berthold & Lloyd, 2024](https://www.ncbi.nlm.nih.gov/pubmed/39202370))_
+_Obtained from Figure 1 of the original publication ([Berthold & Lloyd, 2024](https://www.ncbi.nlm.nih.gov/pubmed/39202370))_
 
 # Dataset Exploration
 * Followed along `Get our Dataset` lecture and coded [DataExploration.Rmd](https://github.com/bcb420-2025/Chloe_Calica/blob/main/A1/DataExploration.Rmd)
