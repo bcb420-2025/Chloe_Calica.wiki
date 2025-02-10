@@ -24,3 +24,5 @@ Entries are labelled in the following format: `Week # . Entry # within that week
  * [Entry 3.1: RMarkdown Basics](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-3.1:-RMarkdown-Basics)
  * [Entry 3.2: Dataset Selection](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-3.2:-Dataset-Selection)
 
+### Week 4
+ * [Entry 4.1: Dataset Exploration](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-4.1:-Dataset-Exploration)
