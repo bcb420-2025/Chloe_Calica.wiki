@@ -3,7 +3,7 @@
 * Normalization:To clean and normalize the dataset before further analysis
 
 **Estimated Time:** 8 hrs
-**Actual Time:** Feb 9 (10:20 pm - 1:20 am), Feb 10 (10:30 am - 12:30 pm; 10:40 pm - 
+**Actual Time:** Feb 9 (10:20 pm - 1:20 am), Feb 10 (10:30 am - 12:30 pm; 10:40 pm - 1:40 am), I know I'm a chronic procastinator T_T
 
 # Dataset Exploration
 I initially just made this journal for dataset exploration then I remembered I needed a journal for the entire assignment 1, so I decided that they will all just be combined in this entry.
