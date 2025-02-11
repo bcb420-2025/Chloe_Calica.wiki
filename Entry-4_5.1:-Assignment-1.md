@@ -102,4 +102,14 @@ filtered_data_matrix = data_matrix[keep,]
    * Since there was a lot of them, I don't think it was wise to omit them, so one solution that I though of was to name them something like "Novel_Gene_1" where the number is sequential to each ensembl id that I had that were mapped to an empty string.
    * I asked on the Piazza Discussion Board just to be safe.
  * As for the other gene ids that has the same HGNC, there were two of them for each HGNC mapped.
-   * I searched the Ensembl ids in the ensembl website and saw that most of them mapped to different transcripts so I just annotated the genes with their transcript numbers.
+   * I searched the Ensembl ids in the [Ensembl](https://useast.ensembl.org/Homo_sapiens/Info/Index?db=core;g=ENSG00000258724;r=8:10725399-10839847;t=ENST00000554914) website and saw that most of them mapped to different transcripts so I just annotated the genes with their transcript numbers.
+   * For example PINX1 had two ensembl ids: ENSG00000254093 and ENSG00000258724
+     * ENSG00000254093 - 8 transcripts were associated with this gene for PIN1X1
+     * ENSG00000258724 - only one transcript, PINX1-209, is associated with this gene so this one was relabelled to the transcript name while the other one was kept unchanged.
+   * GUSBP11
+     * ENSG00000228315: retained GUSBP11
+     * ENSG00000272578: changed to GUSBP11-490
+   * POLR2J3
+     * ENSG00000168255: changed to POLR2J3-UPK3BL2 which is its NCBI gene
+     * ENSG00000285437: retained POLR2J3
+
