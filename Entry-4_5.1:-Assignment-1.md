@@ -71,4 +71,35 @@ filtered_data_matrix = data_matrix[keep,]
 
 # Identifier Mapping
 
+## Ensembl Biomart Code From Lecture
+* Follwed along the codes in lecture as to how I can retrieve HGNC symbols from the Ensembl biomart
+* I did not get any errors with my dataset when running through the code.
+* Dataset Summary after obtaining HGNC symbols:
+  * Number of mapped genes: 16497
+  * Initial gene total: 16620
+  * Absolute Difference: 123
+  * Percent Mapped: 99.25933 %
+* About 0.75% of genes was not mapped to a symbol. Since this is very little, I just simply omitted these rows from the data.
 
+## Dataset Processing after Mapping
+* After mapping to gene symbols, the dataset was processed to look at those situations where one gene mapped to multiple HGNC symbols or where   different gene ids have been mapped to one hgnc.
+
+### One gene and multiple HGNC
+ * Surprinsingly, only one of the genes were mapped to two HGNCs.
+ * This gene had ensembl id **ENSG00000280739**.
+ * To resolve this issue, this gene was searched on the [HGNC](https://www.genenames.org/]) website to gather more information. 
+ * Upon research, one of the given HGNC symbol has been withdrawn while the other one was the aproved version.
+ * Therefore, the approved HGNC symbol was retained and the other one was removed from the dataset.
+ 
+### Different genes but one HGNC
+ * This section had much more results than the previous one.
+   * the empty string ""
+   * PINX1
+   * GUSBP11
+   * POLR2J3
+ * The empty string was a bit of a surprise because there were 1092 genes that were mapped to it.
+   * Upon further investigation, I realized that this was different from those that were not mapped to anything i.e. returned an NA value. These genes were actually mapped to an existing ensembl id but they did not have an HGNC symbol associated with them or as ensembl called them, they were "novel genes."
+   * Since there was a lot of them, I don't think it was wise to omit them, so one solution that I though of was to name them something like "Novel_Gene_1" where the number is sequential to each ensembl id that I had that were mapped to an empty string.
+   * I asked on the Piazza Discussion Board just to be safe.
+ * As for the other gene ids that has the same HGNC, there were two of them for each HGNC mapped.
+   * I searched the Ensembl ids in the ensembl website and saw that most of them mapped to different transcripts so I just annotated the genes with their transcript numbers.
