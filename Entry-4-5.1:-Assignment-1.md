@@ -1,9 +1,9 @@
 **Objective:** To go through Assignment 1
-* (W4) Datset Exploration: To further learn about the dataset I've chosen by going through its associated publication.
-* (W5) Normalization:
+* Datset Exploration: To further learn about the dataset I've chosen by going through its associated publication and exploring how the dataset was generated and from what samples
+* Normalization:To clean and normalize the dataset before further analysis
 
 **Estimated Time:** 8 hrs
-**Actual Time:** Feb 9 (10:20 pm - )
+**Actual Time:** Feb 9 (10:20 pm - 1:20 am), Feb 10 (10:30 am - 12:30 pm; 10:40 pm - 
 
 # Dataset Exploration
 I initially just made this journal for dataset exploration then I remembered I needed a journal for the entire assignment 1, so I decided that they will all just be combined in this entry.
@@ -35,6 +35,28 @@ _Obtained from Figure 1 of the original publication ([Berthold & Lloyd, 2024](ht
 * Learned functions from the package `GEOQuery` on how to  access more information about my dataset.
 * Obtained the raw counts of my data and created a table for the samples and their annotations.
 * Also learned to use inline R expressions in RMarkdown as well as the use of `kable()` from `knitr` to properly display dataframes as tables in the html file.
+
+# Data Cleanup
+## Data Type
+* From the publication, I determined that the dataset contains raw counts by each gene. The datasets were also conventionally named with `...rawcounts.csv.gz` which further confirms that this is indeed raw count data.
+* I confirmed that we were supplied gene level information by looking at the prefix on the row names which started with `ENSG`.
+
+## Initial Data Distributions
+* Created boxplots and density plots for the data.
+* Converted the plotting code into functions so they can be easily reused in later parts of the report.
+
+## Filtering the Dataset
+* The publication also included how they filtered the dataset so I tried to implement it. They said that they filtered out the genes by only keeping those that have "at least more than 1 read in at least 2 samples in one of the groups." 
+* At first, I wasn't sure what they meant by "group" but then I realized it must be the conditions each sample was in i.e. the cell line they were from and the treatment they received. So using the following code from lecture, I modified it so that groups are taken into account when filtering.
+```
+min_num_samples <- 2
+data_matrix <- as.matrix(both_cells_data)
+
+keep = rowSums(cpm(data_matrix) >1) > min_num_samples
+filtered_data_matrix = data_matrix[keep,]
+```
+* Before modification, I still ran the code snippet above (omitted from the report) and ended up with 16541 genes from the initial 29531.
+* When the groups were taken into account, the number of filtered genes was 16620, so not a lot of difference but I still decided to keep this method of filtering.
 
 
 
