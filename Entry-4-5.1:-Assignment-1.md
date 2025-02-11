@@ -58,5 +58,17 @@ filtered_data_matrix = data_matrix[keep,]
 * Before modification, I still ran the code snippet above (omitted from the report) and ended up with 16541 genes from the initial 29531.
 * When the groups were taken into account, the number of filtered genes was 16620, so not a lot of difference but I still decided to keep this method of filtering.
 
+# Normalization
+## Applying TMM to the dataset
+* When creating the DGEList, I wasn't sure what group to put down so I tried both `cell_line` and `treatment` which are the two variables from my sample types.
+* After runnning the code twice with a different group parameter, I loked at the normalized counts and saw that they had the exact value so I figured it doesnt matter which one I choose here so I just removed the other one since it is redundant to have two of the same code if the result is the same anyway.
+* I decided to keep the one that used `treatment` though.
+* I also converted sample_types to a dataframe here because I kept getting errors when I try to access the columns via $. It was initially a matrix so I converted it to a dataframe and then I didn't get any more errors after that.
+
+## Rest of Normalization Section
+* I followed the plotting examples given in lecture and didn't really run into any more errors.
+* As opposed to the dataset in the lecture though, my dataset seems pretty clean plots - this is why I opted for a more simpler dataset to begin with. Since this workflow is new for me, working with a smaller and manageable dataset allowed me to focus more on learning about the methods rather than overwhelmed in trying to decode the information present in my dataset.
+
+# Identifier Mapping
 
 
