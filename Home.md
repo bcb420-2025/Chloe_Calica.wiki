@@ -28,5 +28,11 @@ Entries are labelled in the following format: `Week # . Entry # within that week
  * Combine all the entries so that only one is used for A1
  * [Entry 4-5-6.1: Assignment 1](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-4%E2%80%905%E2%80%906.1:-Assignment-1)
 
+### Week 7
+ * Reading Week
+
+### Week 8/9
+ * 
+
 ## Assignments
  * [A1: Dataset Selection and Initial Processing](https://github.com/bcb420-2025/Chloe_Calica/blob/main/A1_ChloeCalica.html)
