@@ -2,7 +2,7 @@
 
 **Expected time:** 20 hours
 
-**Actual time:** (03/09 - 1.5 hr)
+**Actual time:** (03/09 - 2.5 hr, 7-fwd)
 
 ## Feedback from Assignment 1
 I noted down what I forgot to do in A1 so that I may remeber to include them when doing A2.
@@ -20,3 +20,8 @@ I noted down what I forgot to do in A1 so that I may remeber to include them whe
 * Started the assignment by creating a summary of assignment #1, going over the dataset and what normalization methods were done.
 * Instructions said to assume that the person reading hasn't read Assignment 1 so I tried to make it very specific and including as much information as possible without making this section lengthy.
 * Also included some stats, like the number of genes before and after normalization, and also the number after mapping.
+
+## Saving data from A1
+I wasn't sure which data, aside from the normalized dataset, was needed from A1 so as I went through A2, I saved necessary data from A1 through the save() function. To do this, I run all of my A1 code to regenerate all the objects in my Environment, then using the console, I entered `save(obj_name, file = "obj_name.RData")` to save a copy of the object in a folder inside my A2 directory. In order to load this data in my A2 Rmd file, I hust used the load() function e.g. `load("obj_name.RData")`.
+
+## Differential Expression
