@@ -2,7 +2,7 @@
 
 **Expected time:** 20 hours
 
-**Actual time:** (03/09 - 4.5 hr, 03/10 - 1hr, 12-fwd)
+**Actual time:** (03/09 - 4.5 hr, 03/10 - 3hr, 3-fwd)
 
 ## Feedback from Assignment 1
 I noted down what I forgot to do in A1 so that I may remeber to include them when doing A2.
@@ -39,3 +39,8 @@ hek293_pval <- length(which(qlf_hits_hek293$table$PValue < 0.05))
 hek293_fdr <- length(which(qlf_hits_hek293$table$FDR < 0.05))
 ```
 With this correction, I got 1568 genes for the significant p-vals and 146 genes for the significant FDR, a much better result than the first time around.
+
+### Plots
+Since I'm essentially analyzing two datasets by separating cell lines, I thought that it would be wise to create functions for all the plots that I would be needing. The W8 lectures went over the creation of heatmaps, but it did not go over how to create MA plots or volcano plots so I searched online how to do them. I found this [edgeR workflow](https://research.stowers.org/cws/CompGenomics/Projects/edgeR.html#org2532613) which basically goes over how to create an MA and volcano plot using the table we get from QLFtest. They use exactTest in the resource, but the results table of the two methods have the same column variables so we can follow how they generate the plots.
+
+## ORA
