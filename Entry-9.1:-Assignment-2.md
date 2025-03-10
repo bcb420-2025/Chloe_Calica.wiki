@@ -45,4 +45,11 @@ Since I'm essentially analyzing two datasets by separating cell lines, I thought
 
 * MA Plot - actually discovered that edgeR has a builtin MA plot function called `plotMD()` so I just used that instead. Though the plot from [edgeR workflow](https://research.stowers.org/cws/CompGenomics/Projects/edgeR.html#org2532613) is similar just not highlighted with which genes are significant or not. They do provide some code to do it but since edgeR already has it convenient, there is no need to look at it further.
 
+* Volcano plot - upon further searching on the web, I saw this other [resource](https://morphoscape.wordpress.com/2022/08/09/downstream-bioinformatics-analysis-of-omics-data-with-edger/) that also used edgeR for their analysis. I found their code easier to understand than the previous resource so I adapted their code to make my volcano plots.
+
+Since I'm creating two separate plots for my cell lines, I also used a variety of packages to help me format my plots into one figure. I found it redundant to be having the same figure caption for each figure with the only difference being the cell line lable, so I thought this would be a better way to present them in the report. Here are the packages I used:
+* MA plot - from **baseR**: `par(mfrow = c(1, 2))` before creating the plots and `par(mfrow = c(1, 1))` to reset the plot formatting
+* Volcano plot - from **gridExtra**: `grid.arrange(hek293_volcPlot, huvec_volcPlot, ncol = 2)`. Cannot use `par` here since I used `ggplot` to generate the plot instead of the base R plotting package.
+* Heatmap - `grid.grabExpr` and `grid.arrange` from **gridExtra**. Compared to the MA plots, the ComplexHeatmap plot consists of multiple parts so I first needed to grab the objects (grob) through `grid.grabExpr` before plotting them in the grid.
+
 ## ORA
