@@ -43,4 +43,6 @@ With this correction, I got 1568 genes for the significant p-vals and 146 genes 
 ### Plots
 Since I'm essentially analyzing two datasets by separating cell lines, I thought that it would be wise to create functions for all the plots that I would be needing. The W8 lectures went over the creation of heatmaps, but it did not go over how to create MA plots or volcano plots so I searched online how to do them. I found this [edgeR workflow](https://research.stowers.org/cws/CompGenomics/Projects/edgeR.html#org2532613) which basically goes over how to create an MA and volcano plot using the table we get from QLFtest. They use exactTest in the resource, but the results table of the two methods have the same column variables so we can follow how they generate the plots.
 
+* MA Plot - actually discovered that edgeR has a builtin MA plot function called `plotMD()` so I just used that instead. Though the plot from [edgeR workflow](https://research.stowers.org/cws/CompGenomics/Projects/edgeR.html#org2532613) is similar just not highlighted with which genes are significant or not. They do provide some code to do it but since edgeR already has it convenient, there is no need to look at it further.
+
 ## ORA
