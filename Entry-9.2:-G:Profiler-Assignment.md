@@ -51,7 +51,7 @@ According to the [Cancer Genomic Atlas (TGCA)](https://pmc.ncbi.nlm.nih.gov/arti
 
 ### 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
 
-I donwloaded the CSV files of the dataset to answer this question. Surprisingly, I did not find TFEC to be annotated in any pathway on the query where we limited the geneset size. However, when I returned the query to the default geneset sizes, I found that TFEC is annotated in GO:BP. A total of 18 terms were found though some are related to each other:
+I downloaded the CSV files of the dataset to answer this question. Surprisingly, I did not find TFEC to be annotated in any pathway on the query where we limited the geneset size. However, when I returned the query to the default geneset sizes, I found that TFEC is annotated in GO:BP. A total of 18 terms were found though some are related to each other:
 * (cellular [1]) **response to stimulus** [2], 
 * **response to stress** [3]
 * **positive regulation** of biological [4], cellular [5], biosynthetic [6], macromolecule biosynthetic [7], metabolic [8], and macromolecule metabolic [9] processes
