@@ -2,7 +2,7 @@
 
 **Estimated Time:** 2 hrs
 
-**Actual Time:** 5 pm - 
+**Actual Time:** 1 hr (Was easier to do than I expected) 
 
 ## Parameters Provided
 * **Query Set:** [genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt)
