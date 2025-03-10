@@ -2,7 +2,7 @@
 
 **Expected time:** 20 hours
 
-**Actual time:** (03/09 - 3.5 hr, 11-fwd)
+**Actual time:** (03/09 - 4.5 hr, 03/10 - 1hr, 12-fwd)
 
 ## Feedback from Assignment 1
 I noted down what I forgot to do in A1 so that I may remeber to include them when doing A2.
