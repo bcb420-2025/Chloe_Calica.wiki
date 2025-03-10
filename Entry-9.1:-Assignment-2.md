@@ -2,7 +2,7 @@
 
 **Expected time:** 20 hours
 
-**Actual time:** (03/09 - 2.5 hr, 7-fwd)
+**Actual time:** (03/09 - 3.5 hr, 11-fwd)
 
 ## Feedback from Assignment 1
 I noted down what I forgot to do in A1 so that I may remeber to include them when doing A2.
@@ -25,3 +25,8 @@ I noted down what I forgot to do in A1 so that I may remeber to include them whe
 I wasn't sure which data, aside from the normalized dataset, was needed from A1 so as I went through A2, I saved necessary data from A1 through the save() function. To do this, I run all of my A1 code to regenerate all the objects in my Environment, then using the console, I entered `save(obj_name, file = "obj_name.RData")` to save a copy of the object in a folder inside my A2 directory. In order to load this data in my A2 Rmd file, I hust used the load() function e.g. `load("obj_name.RData")`.
 
 ## Differential Expression
+I followed the code template from class, but then I got confused with which factors I should put for the model.matrix and when creating a DGEList. In Assignment 1, I created the DGEList with the group parameter as the treatment, so I thought to keep this. I also created a model.matrix in A1 with treatment as the main factor followed by cell line. When I used this as the parameters and run `glmQLFTest`, I ended up getting zeroes for both the p-value and FDR which indicated that something is wrong. So, I tried different combinations for the parameters, thinking that I may have just messed up with which factors I chose. However, this did not change the results and I still got zeroes for both p-val and FDR. 
+
+I then looked over my data and code, realizing that it is at this part that I should have separated the samples by cell lines before performing the differential expression. I noted this down when looking at the MDS plots but wasn't sure when exactly I should treat them separately. I then subsetted both the matrix and the factors by cell lines then used treatment as the parameter in DGEList and model.matrix. With this realization, I thought that the problem would have been fixed, however, I stil got 0 for the p-value and surprisingly a 0.0e+00 for FDR. 
+
+Since the FDR changed to scientific notation, I thought that it was being calculated, though it may have been too small to be displayed (I was using `kable` at this time). I tried to print the raw matrix (without any formatting) and saw that there was some values that are indeed extremely small e.g. e+17. From this I concluded, that I was getting values for the p-value and FDR, but it was not displayed properly due to the rounding in `kable`. Thus, after confirming that there were values present, I modified my `kable` code to include `digits=15` so that the numbers will be properly displayed.
