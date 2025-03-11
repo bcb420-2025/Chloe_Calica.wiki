@@ -53,7 +53,7 @@ Since I'm creating two separate plots for my cell lines, I also used a variety o
 * Heatmap - `grid.grabExpr` and `grid.arrange` from **gridExtra**. Compared to the MA plots, the ComplexHeatmap plot consists of multiple parts so I first needed to grab the objects (grob) through `grid.grabExpr` before plotting them in the grid.
 
 ## Thresholded ORA
-I watched the lecture on ORA and then followed along the code at the end of the lecture. I also added a brief of explanation about it on the report.
+I watched the lecture on ORA and then followed along the code at the end of the lecture.
 
 ### Lecture Notes
 * Gene List Enrichment Analysis (Also ORA)
@@ -76,3 +76,12 @@ I watched the lecture on ORA and then followed along the code at the end of the 
   * evaluates the significance of the association between two categorical variables. In this case, whether genes in a specific functional category appear more frequently in the differentially expressed gene (DEG) list than expected by chance.
   * Null Hypothesis: The genes in the category are not enriched in the DEG list (i.e., their presence is due to random chance).
   * Alternative Hypothesis: The genes in the category are significantly enriched in the DEG list.
+
+## Creating Gene Lists
+I did the code at the end of the ORA lecture, but I realized that I didn't really need it at the report since I can just pass the gene names as vectors so I don't need to open the text files. I moved my code into this notebook, but I did not realize that I haven't saved the notebook so I lost my code now. I would recreate it but I don't have time now so I will do so once I've completed A2. I have saved the text files though and they are stored in my A2 git repo.
+
+## Selecting Annotation Sources
+
+* **GO Molecular Function** (BioMart release, 2024-10-27) - captures specific molecular activities such as receptor binding and host defense mechanisms
+* **KEGG** (KEGG FTP, 2024-01-22) - strong in pathway mapping, including metabolic and disease-specific pathways
+* **WikiPathways** (2025-01-10) - useful for capturing emerging insights related to immune response
