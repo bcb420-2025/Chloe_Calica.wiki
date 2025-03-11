@@ -2,7 +2,7 @@
 
 **Expected time:** 20 hours
 
-**Actual time:** (03/09 - 4.5 hr, 03/10 - 3hr, 3-fwd)
+**Actual time:** (03/09 - 4.5 hr, 03/10 - 6.5hr, 9-fwd)
 
 ## Feedback from Assignment 1
 I noted down what I forgot to do in A1 so that I may remeber to include them when doing A2.
@@ -52,4 +52,27 @@ Since I'm creating two separate plots for my cell lines, I also used a variety o
 * Volcano plot - from **gridExtra**: `grid.arrange(hek293_volcPlot, huvec_volcPlot, ncol = 2)`. Cannot use `par` here since I used `ggplot` to generate the plot instead of the base R plotting package.
 * Heatmap - `grid.grabExpr` and `grid.arrange` from **gridExtra**. Compared to the MA plots, the ComplexHeatmap plot consists of multiple parts so I first needed to grab the objects (grob) through `grid.grabExpr` before plotting them in the grid.
 
-## ORA
+## Thresholded ORA
+I watched the lecture on ORA and then followed along the code at the end of the lecture. I also added a brief of explanation about it on the report.
+
+### Lecture Notes
+* Gene List Enrichment Analysis (Also ORA)
+  * We start with a gene list and a gene set or pathway (from annotation databases).
+  * Are any of the genelists statistically overrepresented in our genes?* Two-class design for gene lists
+  * Expression Matrix -> Genes Ranked by Differential Statistic -> Selection by Threshold
+* Why define a threshold and limit list to this set?
+  * Strongest signal may be the most important.
+  * Strongest signal is the easiest way or best place to start
+* **Thresholded List** - genes with p-value < threshold
+  * Are there genese sets that are enriched/over-represented or depleted/under-represented in my list?
+  * Stats: fisher exact test, hypergeometric test
+  * Ex: DAVID (outdated annotations), g:profiler (updated regularly, can upload own annotations), ErichR (have their own sets), GREAT (methylation data)
+* **Non-thresholded List** - ranked gene list
+  * Are there any gene sets that are ranked surprisingly high or low in ranked list? Kind of the same question as thresholded but uses a different statistics
+  * No requirement for a threshold, but an enrichment score.
+  * Stats: KS test, linear models
+  * Ex: GSEA, GSVA (Gene Set Variation Analysis), fGSEA
+* **Fisher's Exact Test** (also hypergeometric)
+  * evaluates the significance of the association between two categorical variables. In this case, whether genes in a specific functional category appear more frequently in the differentially expressed gene (DEG) list than expected by chance.
+  * Null Hypothesis: The genes in the category are not enriched in the DEG list (i.e., their presence is due to random chance).
+  * Alternative Hypothesis: The genes in the category are significantly enriched in the DEG list.
