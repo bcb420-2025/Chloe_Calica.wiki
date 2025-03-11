@@ -34,6 +34,8 @@ Entries are labelled in the following format: `Week # . Entry # within that week
 ### Week 8/9
  * [Entry 8.1: CCDS (Annotation Resource)](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-8.1:-CCDS-(Annotation-Sources-Assignment))
  * [Entry 9.1: Assignment 2](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-9.1:-Assignment-2)
+ * [Entry 9.2: G:Profiler Assignment](https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-9.2:-G:Profiler-Assignment)
 
 ## Assignments
  * [A1: Dataset Selection and Initial Processing](https://github.com/bcb420-2025/Chloe_Calica/blob/main/A1_ChloeCalica.html)
+ * [A2: ]()
