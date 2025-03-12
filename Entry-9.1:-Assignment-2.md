@@ -2,7 +2,7 @@
 
 **Expected time:** 20 hours
 
-**Actual time:** (03/09 - 4.5 hr, 03/10 - 6.5hr, 9-fwd)
+**Actual time:** 03/09 - 4.5 hrs, 03/10 - 8.5 hrs, 03/11 - 6 hrs, 03/12 (oof late again may as well use the whole day to make penalty worth it @_@)
 
 ## Feedback from Assignment 1
 I noted down what I forgot to do in A1 so that I may remeber to include them when doing A2.
@@ -81,7 +81,14 @@ I watched the lecture on ORA and then followed along the code at the end of the 
 I did the code at the end of the ORA lecture, but I realized that I didn't really need it at the report since I can just pass the gene names as vectors so I don't need to open the text files. I moved my code into this notebook, but I did not realize that I haven't saved the notebook so I lost my code now. I would recreate it but I don't have time now so I will do so once I've completed A2. I have saved the text files though and they are stored in my A2 git repo.
 
 ## Selecting Annotation Sources
-
+Initially, I wanted to do 5 of the annotation resources. I ended up only keeping GO:BP and Reactome for my report, but the other three I considered are the following:
 * **GO Molecular Function** (BioMart release, 2024-10-27) - captures specific molecular activities such as receptor binding and host defense mechanisms
 * **KEGG** (KEGG FTP, 2024-01-22) - strong in pathway mapping, including metabolic and disease-specific pathways
 * **WikiPathways** (2025-01-10) - useful for capturing emerging insights related to immune response
+When I did the first set of my analysis with all the sources mentioned above, I found that it was always GO:BP and Reactome that had the most statistically significant as well as "seemingly" relevant annotations. For example, when I performed ORA for the HUVEC combined gene data set, I got the following results which made me reconsider whether I should omit these annotation sources.
+* *GO Molecular Function**: the top molecular functions mentioned are a bit general like __ . Since I wanted to focus more on the pathways affected rather than by what mechanisms the bacteria infects the cell, I decided it is better not to include this resource. However, if I did decide to look at the specific molecular interactions between the bacterial and HUVEC cells, GO:MF would be an important source to include.
+* **KEGG**: the top annotations for this gene set from KEGG included many infectious diseases such as ___ that are likely included because they all invoke the immune response against pathogens but do not really connect much to _B. burgdorferi_ or lyme disease. Due to this reason, I also decided to omit it from the ORA.
+* **WikiPathways**: one of the top hits from WP is actually in the top 10 significantly enriched pathway; however, this is a repeated term from Reactome where it scored as the most enriched pathway overall. Looking at the other annotations from WP, we see similar results with Reactome and we also see specific disease pathways like those seen in KEGG which again do not relate much to _B. burgdorferi_ or lyme disease other than the fact that they are pathogen-related diseases. Thus, I also decide to omit it from the list.
+
+## Discussion: HEK293
+When I was comparing my FDR-corrected gene set to that of the original publication's DE genes, I saw that there was a typo (or maybe an alternative naming convention?) on one of the genes. In my list, I had it as "TGFB*I*"  while they had it as "TGFB*1*". Upon further search online, I found out that they are actually distinct genes so to confirm which one is correct, I looked back at the ENSEMBL ids. 
