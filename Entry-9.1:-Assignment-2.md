@@ -2,7 +2,9 @@
 
 **Expected time:** 20 hours
 
-**Actual time:** 03/09 - 4.5 hrs, 03/10 - 8.5 hrs, 03/11 - 6 hrs, 03/12 (oof late again may as well use the whole day to make penalty worth it @_@)
+**Actual time:** 03/09 - 4.5 hrs, 03/10 - 8.5 hrs, 03/11 - 6 hrs, 
+* 03/12 - oof late again may as well use the whole day to make penalty worth it @_@
+* 03/14 - Welp, had a mini mid-week breakdown so I still haven't submitted (do people actually read this?? not me treating it like a real journal). Anyways, we back on the grind, I promise I will submit it and take the mega L of -7.5% deduction. Lezzgo boys!
 
 ## Feedback from Assignment 1
 I noted down what I forgot to do in A1 so that I may remeber to include them when doing A2.
@@ -95,3 +97,16 @@ When I did the first set of my analysis with all the sources mentioned above, I 
 
 ## Discussion: HEK293
 When I was comparing my FDR-corrected gene set to that of the original publication's DE genes, I saw that there was a typo (or maybe an alternative naming convention?) on one of the genes. In my list, I had it as "TGFB*I*"  while they had it as "TGFB*1*". Upon further search online, I found out that they are actually distinct genes so to confirm which one is correct, I looked back at the ENSEMBL ids. Indeed, I found that they were two different genes as they came from differnt transcripts. Although their names are almost the same, they have different functional impacts. [TGFB1](https://medlineplus.gov/genetics/gene/tgfb1/) is involved in proliferation, differentiation, apoptosis and most relevantly inflammatory processes in the immune system. On the other hand, [TGFBI](https://medlineplus.gov/genetics/gene/tgfbi/) is secreted from the cells and becomes part of the extracellular matrix where it helps in cell adhesion and movement. As such, possible discrepancies on why we got different results are discussed further on my report.
+
+The authors also used a different method for finding their annotations. Although we both used Reactome, they used the [Reactome database](https://reactome.org/PathwayBrowser/#/) directly and not through gprofiler2. I tried to replicate their results (since I only had to plug in a list of genes in the website), and I was able to get the results they mentioned in their study. This means that the eventhough the reactome verision i n gprofiler2 is up to date, their may be differences in how they handle inputs? leading to different annotations returned.
+
+Result using our gene list:
+![image](https://github.com/user-attachments/assets/f0b9b944-e202-404e-9ed1-b4d2f8132a10)
+
+Result using author gene list:
+Page 1/4
+![image](https://github.com/user-attachments/assets/1a0b9fd1-19e6-4c79-b7e0-a32493722f6c)
+Page2/4
+![image](https://github.com/user-attachments/assets/c5334143-217e-4093-9e1a-8b188307074c)
+
+* Pre-Notch Processing in Glogi was found in second page (sorted by p-val). WAsa no surprise I didnt get it in my list because this term was only associated with one gene and this gene was not on my list. What is surprising was that it was significant since it only belonged to one gene.
