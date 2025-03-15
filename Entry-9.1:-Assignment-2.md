@@ -110,3 +110,10 @@ Page2/4
 ![image](https://github.com/user-attachments/assets/c5334143-217e-4093-9e1a-8b188307074c)
 
 * Pre-Notch Processing in Glogi was found in second page (sorted by p-val). WAsa no surprise I didnt get it in my list because this term was only associated with one gene and this gene was not on my list. What is surprising was that it was significant since it only belonged to one gene.
+
+
+## Discussion: HUVEC
+Below shows figure summary from original publication of similar/different genes found among the datasets as well as publications they looked at:
+https://www.ncbi.nlm.nih.gov/corecgi/tileshop/tileshop.fcgi?p=PMC3&id=40546&s=194&r=1&c=1
+
+They mentioned 69 DE genes in their list, but they don't really show this list explicitly so I guess I have to look at this figure to get all of them, but its kind of hard since I also have like 74 genes to look and compare.
