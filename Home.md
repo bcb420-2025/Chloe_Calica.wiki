@@ -38,4 +38,4 @@ Entries are labelled in the following format: `Week # . Entry # within that week
 
 ## Assignments
  * [A1: Dataset Selection and Initial Processing](https://github.com/bcb420-2025/Chloe_Calica/blob/main/A1_ChloeCalica.html)
- * [A2: ]()
+ * [A2: Differential Expression and ORA](https://github.com/bcb420-2025/Chloe_Calica/blob/main/A2_ChloeCalica.html)
