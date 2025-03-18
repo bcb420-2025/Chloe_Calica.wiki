@@ -1,0 +1,40 @@
+**Objective:** Perform a GSEA preranked analysis given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes
+
+**Expected Time:** 2 hrs
+
+**Actual Time:** 
+
+## GSEA Parameters:
+* [mesenchymal vs immuno rank fileLinks to an external site.](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
+* genesets from the [baderlab genesetLinks to an external site.](http://download.baderlab.org/EM_Genesets/) collection from January 1, 2025 containing GO biological process, no IEA and pathways.
+* maximum geneset size of 200
+* minimum geneset size of 15
+* gene set permutation (?)
+
+## Assignment Questions
+### Reasoning For Parameters
+* **Maximum geneset size of 200**
+  * <u>Definition</u>: Exclude larger sets. Default in GSEA is 500.
+  * Using a value of 200 means we are decreasing the amount of large sets in our enrichment analysis since large sets can usually dominate the results, masking the smaller, more specific pathways.
+  * By choosing 200, we ensure that we do not get broad, less informative sets and avoidant redundant sets that have overlaps in multiple pathways.
+* **Minimum geneset size of 15**
+  * <u>Definition</u>: Exclude smaller sets. Default in GSEA is 15.
+  * Very small gene sets are more susceptible to random noise. With fewer genes, the enrichment score becomes unstable as they become inflated.
+  * A minimum of 15 ensures that there are enough genes in the set to generate a stable score while also ensuring that the pathways we get are meaningful and not fragmented i.e. partial/incomplete pathways.
+* **Gene set permutation = 2000:** 
+  * Number was not provided in the assignment. The GSEA tutorial says to do 100, the lecture/paper on GSEA says a 1000, but it said to do 2000 when running our own dataset.
+  * <u>Definition</u>: This paramater is the number of times that the gene-sets will be randomized in order to create a null distribution to calculate the FDR.
+  * Picked 2000 since it's not too big and not too little.
+    * Too few permutations can result to a poorly estimated null distribution. 
+    * More permutations can improve the null distribution slightly, but it may not justify the added computational cost.
+
+### Top Gene Sets in Ranked Lists
+| |Mesenchymal sub type| Immunoreactive subtype |
+|--|-------------------|------------------------|
+|**Top Gene Set**| |
+|**Pvalue** || |
+|**ES** | | |
+|**NES** | | |
+|**FDR** | | |
+|**Genes in Leading Edge** | | |
+|**Top Gene** | | |
