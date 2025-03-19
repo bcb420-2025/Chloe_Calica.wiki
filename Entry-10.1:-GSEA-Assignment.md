@@ -2,7 +2,7 @@
 
 **Expected Time:** 2 hrs
 
-**Actual Time:** 
+**Actual Time:** 1.5 hrs
 
 ## GSEA Parameters:
 * [mesenchymal vs immuno rank fileLinks to an external site.](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
@@ -41,6 +41,9 @@
 |**FDR** | 0.0| 0.0|
 |**Genes in Leading Edge** | 56% | 73%|
 |**Top Gene** | FBN1 <br> Rank in List: 4, <br> Rank Metric Score: 32.4 <br> Running ES: 0.0234 | PROCR <br> Rank in List: 1960, <br> Rank Metric Score: 2.513 <br> Running ES: -0.1249|
+
+
+_[Link to GSEA User Guide](https://docs.gsea-msigdb.org/#GSEA/GSEA_User_Guide/#interpreting-gsea-results)_
 
 
 ### Running the GSEA Software
