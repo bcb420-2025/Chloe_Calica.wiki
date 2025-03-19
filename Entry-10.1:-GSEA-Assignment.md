@@ -46,7 +46,7 @@
 _[Link to GSEA User Guide](https://docs.gsea-msigdb.org/#GSEA/GSEA_User_Guide/#interpreting-gsea-results)_
 
 
-### Running the GSEA Software
+## Running the GSEA Software
 * I initially got this error when I loaded the files. 
 ![image](https://github.com/user-attachments/assets/15516eeb-e961-4191-b5ee-1ac8dcc19265)
 * Apparently there are repeats on the first column, I'm not sure how to fix it so I opted to use the most recent gene set from the Bader Lab.
