@@ -7,6 +7,7 @@
 ## GSEA Parameters:
 * [mesenchymal vs immuno rank fileLinks to an external site.](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
 * genesets from the [baderlab genesetLinks to an external site.](http://download.baderlab.org/EM_Genesets/) collection from January 1, 2025 containing GO biological process, no IEA and pathways.
+  * Used most recent instead from March 1, 2025. See [error]() below.
 * maximum geneset size of 200
 * minimum geneset size of 15
 * gene set permutation (?)
@@ -38,3 +39,11 @@
 |**FDR** | | |
 |**Genes in Leading Edge** | | |
 |**Top Gene** | | |
+
+
+### Running the GSEA Software
+* I initially got this error when I loaded the files. 
+![image](https://github.com/user-attachments/assets/15516eeb-e961-4191-b5ee-1ac8dcc19265)
+* Apparently there are repeats on the first column, I'm not sure how to fix it so I opted to use the most recent gene set from the Bader Lab.
+  * [Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2025_symbol.gmt](https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2025_symbol.gmt)
+  * This one worked well on first try so just went with this one.
