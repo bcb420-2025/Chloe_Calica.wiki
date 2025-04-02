@@ -39,6 +39,10 @@ Entries are labelled in the following format: `Week # . Entry # within that week
 ### Week 10
  * [Entry 10.1: GSEA Assignment]()
 
+### Week 11/12
+ * [Entry 11-12.1: Assignment 3]()
+
 ## Assignments
  * [A1: Dataset Selection and Initial Processing](https://github.com/bcb420-2025/Chloe_Calica/blob/main/A1_ChloeCalica.html)
  * [A2: Differential Expression and ORA](https://github.com/bcb420-2025/Chloe_Calica/blob/main/A2_ChloeCalica.html)
+ * [A3: Dataset Pathway and Network Analysis()
