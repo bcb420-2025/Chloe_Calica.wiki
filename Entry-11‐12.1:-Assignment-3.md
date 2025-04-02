@@ -23,3 +23,6 @@ No outstanding comments to be addressed form Assignment 2. Will do the same as I
 docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2025
 ```
 
+## Non-thresholded GSEA
+* Obtained the QLF Hits dataframe from A2 then performed all processing in A3 to create the rank file.
+* Referred to GSEA Lecture on how to create the rankings.
