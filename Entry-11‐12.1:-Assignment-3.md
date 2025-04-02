@@ -14,4 +14,12 @@ No outstanding comments to be addressed form Assignment 2. Will do the same as I
 ## Introduction
 * Started the assignment by creating a summary of assignment 1 and 2 though with more detail on the second one.
 * I wasn't sure if I should follow the knitr_child example or just add a link to the assignments. Will test how it looks first and if it looks fine i.e. not long enough then I'll maybe use it. If it's too bulky though might just opt to use the link so it doesnt clutter the report.
+  * Yeah it ended up adding the whole assignment which isn't really that nice since the document would be too long.
+  * would just include a link to the html file in github
+
+
+* Keep forgetting to add the docker command here for easy reference
+```
+docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2025
+```
 
