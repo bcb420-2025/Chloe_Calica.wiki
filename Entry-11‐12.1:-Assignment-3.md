@@ -2,7 +2,7 @@
 
 **Expected Time:** 20 hours
 
-**Actual Time:** (04/02 - 1hr)
+**Actual Time:** (04/02 - 4hrs, 04/03 - )
 
 **Aside:** To whoever is reading this, I know I did it late again please forgive me 🥹. Senioritis has kicked in yet again. I promised not to be late this time because I did submit A2 late as well, but I should have known better not to keep my hopes up. I think I can push through this assignment though and not to worry, all my assignments in all other courses are late as well so no selectivity there 😅. If one is late, everthing is late, at least I still submitted it. I still don't know if anyone is reading this but if this is inappropriate, I apologize loool. I keep ending up treating it as an actual journal albeit not scientific or professional but still related to the project regardless. Welp, thanks for listening, lez get to work.
 
@@ -32,4 +32,18 @@ docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:87
 
 ### Running GSEA
 * When I was getting the GMT file using the code from the Bader lab, I kept running into an error saying that "No such file or directory" exists. Turns out, I just wrote the output dir wrong. Instead of `gseaOutput`, I wrote `/gseaOutput`. After I fixed this, I was able to download the gmt file with no problems and i also changed all other variables using directory file names.
-* 
+* I had a hard time running the GSEA programmatically in R and I found it was because the Java installed in the docker was not updated based on the GSEA requirements. I further got confused because I did not realize early on that the Java in my computer is different from the Java in the docker container. So even though I did have the latest Java version in my computer, I wasn't actually changing the version in the docker instance.
+* In order to fix this, I consulted my dear best friend ChatGPT and I ended up in Windows Poershell trying to update Java in my docker instance. Here are the stps that I followed which ventually allowed GSEA to run.
+  * Restart Docker with Root User
+    * I tried doing the following steps in the Rstudio terminal, but I kept getting errors saying it did not have `sudo` capabilities so I asked ChatGPT and this is the route it made me go instead
+    * Opened Windows Powershell in my computer.
+    * Type the ff. command: `docker exec -it --user root <container_name> bash`
+    * To determine my containe name, I just wen to my already open docker desktop app.
+    * Now, I was inside the container as root.
+  * Install Java 21 (latest stable version)
+    * `apt update` to get all available updates
+    * `apt install -y openjdk-21-jdk` to install latest Java version inside Docker
+  * Verify that Java version is changed
+    * it should automatically set the latest one to default but to sure, I just typed `java -version` to see which one is currently set
+    * then I just restarted the RStudio container by typing `exit` then `docker restart <container_name>`
+    * I reran my code and I did not get any immediate errors which was a good sign. It ended up taking a while to finish, but I now see resealts in the ouput directory I have specified.
