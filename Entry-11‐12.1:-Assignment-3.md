@@ -24,5 +24,12 @@ docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:87
 ```
 
 ## Non-thresholded GSEA
+
+### Obtaining Ranked Gene List
 * Obtained the QLF Hits dataframe from A2 then performed all processing in A3 to create the rank file.
-* Referred to GSEA Lecture on how to create the rankings.
+* Referred to GSEA Lecture on how to create the rankings. 
+* Searched about how the `.rnk` file is formatted and its basically just two columns with the gene and the ranking so created that file using `write.table`
+
+### Running GSEA
+* When I was getting the GMT file using the code from the Bader lab, I kept running into an error saying that "No such file or directory" exists. Turns out, I just wrote the output dir wrong. Instead of `gseaOutput`, I wrote `/gseaOutput`. After I fixed this, I was able to download the gmt file with no problems and i also changed all other variables using directory file names.
+* 
