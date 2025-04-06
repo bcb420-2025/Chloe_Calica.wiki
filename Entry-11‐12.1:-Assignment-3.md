@@ -6,6 +6,8 @@
 
 **Aside:** To whoever is reading this, I know I did it late again please forgive me 🥹. Senioritis has kicked in yet again. I promised not to be late this time because I did submit A2 late as well, but I should have known better not to keep my hopes up. I think I can push through this assignment though and not to worry, all my assignments in all other courses are late as well so no selectivity there 😅. If one is late, everthing is late, at least I still submitted it. I still don't know if anyone is reading this but if this is inappropriate, I apologize loool. I keep ending up treating it as an actual journal albeit not scientific or professional but still related to the project regardless. Welp, thanks for listening, lez get to work.
 
+Nevermind, who was I kidding 💀. I should have known I cant do anything when I just don't feel like it. Anyways, It's been 5 days since D-day and we still here. At least I still plan on submitting it. This is the sign the universe gave me that I should really leave school and never look back 🤡. Should have kept my minimum wage Maccads jobs.
+
 ## Feedback From Assignment 2
 I surprisingly did well in the previous assignment despite submitting late. Shoutout to Professor Isserlin who was nice enough to give me an extension. (Thanks a ton!). Will not beg for an extension on this assignment. I deserve the deduction after all, but I will try to get the bonus points at least: "If GSEA and Cytoscape and EM performed on the fly then you can get up to 4 bonus marks on the assignment."
 
@@ -47,3 +49,12 @@ docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:87
     * it should automatically set the latest one to default but to sure, I just typed `java -version` to see which one is currently set
     * then I just restarted the RStudio container by typing `exit` then `docker restart <container_name>`
     * I reran my code and I did not get any immediate errors which was a good sign. It ended up taking a while to finish, but I now see resealts in the ouput directory I have specified.
+
+### GSEA Results
+* Was able to successfully run GSEA, though was a bit confused by the results at first. I ended up finding the `index.html` file which is exactly the same as the one in the GSEA GUI version and form there, I was able to navigate to the more specific results of the analysis.
+* Asked ChatGPT if there is a way to embed html commands in the Rmarkdown and eventually found the ff command which eas able to show the preview of `index.html` although some of the internal links were broken. Was too lazy to try and figure it out as it wasn't that essential so I just stayed with the ff code:
+```
+# {r, echo=FALSE, results='asis'} comment it out in case it runs??
+cat('<iframe src="../gseaOutput/ControlvsBbExposure/index.html" width="100%" height="500px"></iframe>')
+```
+* Got confused again on which one is na_pos and na_neg so had to read around on how to interpret the results.
