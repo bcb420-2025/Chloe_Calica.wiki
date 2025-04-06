@@ -8,6 +8,8 @@
 
 Nevermind, who was I kidding 💀. I should have known I cant do anything when I just don't feel like it. Anyways, It's been 5 days since D-day and we still here. At least I still plan on submitting it. This is the sign the universe gave me that I should really leave school and never look back 🤡. Should have kept my minimum wage Maccads jobs.
 
+Gir;, Im never finishing this. Should I just submit now, coz I'm too tired to care anymore.
+
 ## Feedback From Assignment 2
 I surprisingly did well in the previous assignment despite submitting late. Shoutout to Professor Isserlin who was nice enough to give me an extension. (Thanks a ton!). Will not beg for an extension on this assignment. I deserve the deduction after all, but I will try to get the bonus points at least: "If GSEA and Cytoscape and EM performed on the fly then you can get up to 4 bonus marks on the assignment."
 
@@ -58,3 +60,5 @@ docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:87
 cat('<iframe src="../gseaOutput/ControlvsBbExposure/index.html" width="100%" height="500px"></iframe>')
 ```
 * Got confused again on which one is na_pos and na_neg so had to read around on how to interpret the results.
+
+## Visualization with Cytoscape
