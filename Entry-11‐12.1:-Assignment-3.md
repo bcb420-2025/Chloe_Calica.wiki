@@ -8,7 +8,9 @@
 
 Nevermind, who was I kidding 💀. I should have known I cant do anything when I just don't feel like it. Anyways, It's been 5 days since D-day and we still here. At least I still plan on submitting it. This is the sign the universe gave me that I should really leave school and never look back 🤡. Should have kept my minimum wage Maccads jobs.
 
-Gir;, Im never finishing this. Should I just submit now, coz I'm too tired to care anymore.
+Girl, Im never finishing this. Should I just submit now, coz I'm too tired to care anymore.
+
+Ok Chloe, we finally done. good job, at least u finished it, albeit 1 week later loooool.
 
 ## Feedback From Assignment 2
 I surprisingly did well in the previous assignment despite submitting late. Shoutout to Professor Isserlin who was nice enough to give me an extension. (Thanks a ton!). Will not beg for an extension on this assignment. I deserve the deduction after all, but I will try to get the bonus points at least: "If GSEA and Cytoscape and EM performed on the fly then you can get up to 4 bonus marks on the assignment."
@@ -62,3 +64,8 @@ cat('<iframe src="../gseaOutput/ControlvsBbExposure/index.html" width="100%" hei
 * Got confused again on which one is na_pos and na_neg so had to read around on how to interpret the results.
 
 ## Visualization with Cytoscape
+* Followed the automation steps for cytoscape, though I had to use the GUI to manually layout the networks the way I wanted it.
+* Played around the settings so it displays nicely.
+* For the specific pathway I looked at, I couldn't figure out how to put on the p-value and original log fold value so I just did the rank score, the same one I used to generate the GSEA results. This was the only one that I saw from the options.
+  * I also got a bit confused with this one since apparently it only needed a gene list and not our gsea results, so I went back to my network, found the pathway in the Node Table and saw there is a column there for the genes associated with it. I copied that and pasted that to Reactome where it did like a pathway enrichment analysis?
+* I didn't automate this last part since it's more visual work.
